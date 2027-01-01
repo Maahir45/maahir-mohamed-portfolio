@@ -174,6 +174,7 @@ button { font: inherit; }
 .contact-overline { color: #8da196; margin: 45px 0 10px; font-size: 8px; }
 .contact-inner h2 { margin: 0; font-size: clamp(49px, 7.5vw, 90px); line-height: .98; letter-spacing: -.075em; font-weight: 600; }
 .contact-copy { max-width: 405px; margin: 18px 0 20px; color: #98a79d; font-size: 11px; line-height: 1.9; }
+.contact-methods { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
 .contact-email { display: inline-flex; align-items: center; gap: 11px; padding-bottom: 5px; color: var(--green-light); border-bottom: 1px solid rgba(109,226,154,.42); font-size: 12px; }
 .contact-email span { font-size: 14px; }
 .contact-button { display: flex; width: fit-content; margin-top: 25px; }
